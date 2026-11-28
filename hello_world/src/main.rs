@@ -16,7 +16,7 @@ fn main() {
     // for loops
 
     for _ in 1..5 {
-        println!("This is a for loop!\n");
+        println!("This is a for loop!");
     }
 
     // if else & scan
@@ -25,8 +25,8 @@ fn main() {
     let age2 = 18;
 
     if age1 > 17 && age2 > 17 {
-        println!("Both are allowed in!\n");
+        println!("Both are allowed in!");
     } else {
-        println!("Not allowed in!\n");
+        println!("Not allowed in!");
     }
 }
